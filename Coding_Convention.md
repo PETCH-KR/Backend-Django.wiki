@@ -38,3 +38,48 @@ filename = 'foobar.txt'
 basename, __, ext = filename.rpartition('.')
 ```
 
+### 동일한 내용물을 가진 길이 N의 리스트 만들기
+
+```
+four_nones = [None] * 4
+```
+
+### 길이가 N인 리스트가 들어있는 리스트 만들기
+
+```
+four_lists = [[] for __ in range(4)]
+```
+
+### 리스트로 문자열 만들기
+
+```
+letters = ['s', 'p', 'a', 'm']
+word = ''.join(letters)
+```
+
+### 조건문 
+
+*Bad*
+
+```
+if attr == True:
+    print('True!')
+
+if attr == None:
+    print('attr is None!')
+```
+
+*Good*
+```
+# Just check the value
+if attr:
+    print('attr is truthy!')
+
+# or check for the opposite
+if not attr:
+    print('attr is falsey!')
+
+# or, since None is considered false, explicitly check for it
+if attr is None:
+    print('attr is None!')
+```
