@@ -83,3 +83,18 @@ if not attr:
 if attr is None:
     print('attr is None!')
 ```
+
+### 딕셔너리 value 접근
+x in d 문법을 쓰거나, dict.get() 사용
+
+```
+d = {'hello': 'world'}
+
+print(d.get('hello', 'default_value')) # prints 'world'
+print(d.get('thingy', 'default_value')) # prints 'default_value'
+
+# Or:
+if 'hello' in d:
+    print(d['hello'])
+```
+
