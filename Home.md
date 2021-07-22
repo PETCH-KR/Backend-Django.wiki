@@ -1,1 +1,1 @@
-Welcome to the Backend-Django wiki!
+[Coding Convention](https://github.com/PETCH-KR/Backend-Django/wiki/Coding_Convention)
