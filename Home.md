@@ -6,7 +6,7 @@
   "success" : true,
   "message: : "",
   "data" : {
-           "A" : { }
+           "~~~" : { ... }
           }
 }
 ```
