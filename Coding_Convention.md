@@ -5,6 +5,10 @@
 black main.py
 ```
 
+Editor에서 자동으로 black 포맷팅 해줄 수 있음.
+
+[공식문서 참고](https://black.readthedocs.io/en/stable/integrations/editors.html?highlight=Editor#editor-integration)
+
 ## 코딩 스타일
 
 https://python-guide-kr.readthedocs.io/ko/latest/writing/style.html 참고
